@@ -1,0 +1,8 @@
+- Un livreur peut effectuer plusieurs tournées.
+- Une tournée est effectuée par un seul livreur.
+- Une tournée utilise une seule moto.
+- Un livreur peut changer de moto entre deux journées.
+- Une moto ne peut pas être utilisée simultanément par deux tournées.
+- Une moto en panne ne peut pas effectuer de tournée.
+- Chaque zone possède une distance définie par rapport à un dépôt.
+- Le salaire dépend des recettes journalières et des paramètres de rémunération.

@@ -43,28 +43,28 @@
 
 ## 0. Préparation
 
-| ✔    | Tâche                                                                      | Qui   | Statut  | Remarque |
-| ---- | -------------------------------------------------------------------------- | ----- | ------- | -------- |
-| [x]  | Dépôt Git créé et partagé avec l'enseignant                                | maeva | À faire |          |
-| [x]  | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | maeva | À faire |          |
-| [x]  | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | maeva | À faire |          |
-| [ x] | Connexion à la base configurée et testée                                   | maeva | À faire |          |
-| [x]  | Répartition des tâches entre les deux membres du binôme                    | maeva | À faire |          |
-| [x]  | Lecture complète du sujet et liste des questions au besoin                 |       | À faire |          |
-|      |                                                                            |       |         |          |
+| ✔    | Tâche                                                                      | Qui   | Statut | Remarque |
+| ---- | -------------------------------------------------------------------------- | ----- | ------ | -------- |
+| [x]  | Dépôt Git créé et partagé avec l'enseignant                                | maeva | fait   |          |
+| [x]  | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | maeva | fait   |          |
+| [x]  | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | maeva | fait   |          |
+| [ x] | Connexion à la base configurée et testée                                   | maeva | fait   |          |
+| [x]  | Répartition des tâches entre les deux membres du binôme                    | maeva | fait   |          |
+| [x]  | Lecture complète du sujet et liste des questions au besoin                 | maeva | fait   |          |
+|      |                                                                            |       |        |          |
 
 ## 1. Conception de la base de données
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| ✔   | Tâche                                                                                              | Qui   | Statut  | Remarque |
+| --- | -------------------------------------------------------------------------------------------------- | ----- | ------- | -------- |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Riana | fait    |          |
+| [x] | Modèle conceptuel de données (MCD) dessiné                                                         | Riana | fait    |          |
+| [x] | Modèle logique de données (MLD) rédigé                                                             | Riana | fait    |          |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Riana | fait    |          |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Riana | fait    |          |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Riana | gitfait |          |
+| [ ] | Table des pannes de moto (date de début, date de fin)                                              |       | À faire |          |
+| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |       | À faire |          |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
