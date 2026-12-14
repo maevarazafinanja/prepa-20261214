@@ -51,3 +51,25 @@ CREATE TABLE tournee (
     FOREIGN KEY (id_depot) REFERENCES depot(id_depot),
     FOREIGN KEY (id_zone) REFERENCES zone(id_zone)
 );
+
+CREATE TABLE panne (
+    id_panne INT AUTO_INCREMENT PRIMARY KEY,
+    date_debut DATETIME NOT NULL,
+    date_fin DATETIME,
+    id_moto INT NOT NULL,
+
+    FOREIGN KEY (id_moto) REFERENCES moto(id_moto)
+);
+
+
+CREATE TABLE parametre_salaire (
+    id_parametre INT AUTO_INCREMENT PRIMARY KEY,
+    id_moto INT NOT NULL,
+    montant_minimum DECIMAL(10,2) NOT NULL,
+    taux_atteint DECIMAL(5,2) NOT NULL DEFAULT 25.00,
+    taux_non_atteint DECIMAL(5,2) NOT NULL DEFAULT 8.00,
+    date_debut DATE NOT NULL,
+    date_fin DATE,
+
+    FOREIGN KEY (id_moto) REFERENCES moto(id_moto)
+);
