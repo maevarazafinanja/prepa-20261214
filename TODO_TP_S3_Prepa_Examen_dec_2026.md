@@ -70,14 +70,14 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 ## 2. Jeu de données de test
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| ✔    | Tâche                                                                         | Qui   | Statut | Remarque |
+| ---- | ----------------------------------------------------------------------------- | ----- | ------ | -------- |
+| [x]  | Script `insert_data.sql` créé                                                 | maeva | fait   |          |
+| [ x] | Au moins 4 motos et 4 livreurs                                                | maeva | fait   |          |
+| [x ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         | maeva | fait   |          |
+| [x ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      | maeva | fait   |          |
+| [x ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | maeva | fait   |          |
+| [x ] | Pannes insérées, dont une qui chevauche deux mois                             | maeva | fait   |          |
 
 ## 3. Saisie des tournées
 
